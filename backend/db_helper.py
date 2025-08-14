@@ -11,7 +11,7 @@ def get_db_cursor(commit=False):
     connection = mysql.connector.connect(
         host="localhost",
         user="root",
-        password="root",
+        password="manoj123",
         database="expense_manager"
     )
 
@@ -59,6 +59,12 @@ def fetch_expense_summary(start_date, end_date):
         data = cursor.fetchall()
         return data
 
+def fetch_expense_by_month(year):
+    logger.info(f"fetched expense by year called with year {year}")
+    with get_db_cursor() as cursor:
+        cursor.execute(f"SELECT YEAR(expense_date) AS year,monthname(expense_date) AS month,SUM(amount) AS total_expense FROM expenses WHERE YEAR(expense_date) = %s GROUP BY YEAR(expense_date), monthname(expense_date) ORDER BY month",(year,))
+        data = cursor.fetchall()
+        return data
 
 if __name__ == "__main__":
     expenses = fetch_expenses_for_date("2024-09-30")

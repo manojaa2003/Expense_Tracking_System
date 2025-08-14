@@ -85,3 +85,27 @@
 2024-09-03 18:04:25,333 - db_helper - INFO - delete_expenses_for_date called with 2024-08-15
 2024-09-03 18:04:30,552 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-16
 2024-09-03 18:04:34,641 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-08-14 19:11:46,028 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-14 19:11:58,883 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-14 19:11:58,940 - db_helper - INFO - fetched expense by year called with year 2025
+2025-08-14 19:20:46,191 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-14 19:24:51,948 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-08-14 19:25:13,944 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-08-14 19:25:13,985 - db_helper - INFO - delete_expenses_for_date called with 2024-08-02
+2025-08-14 19:25:14,004 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 100.0, category: Entertainment, notes: Movie tickets
+2025-08-14 19:25:14,014 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 150.0, category: Shopping, notes: New shoes
+2025-08-14 19:25:14,020 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 400.0, category: Food, notes: Groceries for the week
+2025-08-14 19:25:14,026 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 80.0, category: Entertainment, notes: Concert tickets
+2025-08-14 19:25:14,034 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 100.0, category: Shopping, notes: Clothes
+2025-08-14 19:25:26,687 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-08-14 19:25:26,731 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-08-14 19:25:33,249 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-08-14 19:25:34,101 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-08-14 19:25:34,142 - db_helper - INFO - fetched expense by year called with year 2024
+2025-08-14 19:25:41,496 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-08-14 19:25:42,570 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-08-14 19:25:42,611 - db_helper - INFO - fetched expense by year called with year 2025
+2025-08-14 19:31:03,821 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-08-14 19:31:03,928 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-08-14 19:33:17,520 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-08-14 19:33:17,564 - db_helper - INFO - fetched expense by year called with year 2025

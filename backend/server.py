@@ -53,3 +53,16 @@ def get_analytics(date_range: DateRange):
         }
 
     return breakdown
+
+@app.get("/analytics/{exp_year}")
+def get_analytics_months(exp_year:int):
+    data = db_helper.fetch_expense_by_month(exp_year)
+    if data is None:
+        raise HTTPException(status_code=500,detail="failed to retrive expenses from database")
+    breakdown = []
+    for row in data:
+        breakdown.append({
+                "date" : row['month'],
+                "total": row['total_expense']
+        })
+    return breakdown
